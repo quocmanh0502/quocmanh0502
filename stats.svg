@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195">
+<style>
+  .t { font: 700 18px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; }
+  .l { font: 400 14px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #9aa0c3; }
+  .v { font: 700 14px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #e6e8f5; }
+  .row { animation: in .6s ease-out both; }
+  @keyframes in { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: none; } }
+  .bar { transform-origin: left; animation: grow 1.2s ease-out both; }
+  @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#1b2450"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="494" height="194" rx="10" fill="url(#bg)" stroke="#2b3160"/>
+<text x="25" y="36" class="t">Thống kê GitHub</text>
+<g class="row" style="animation-delay:0ms"><text x="25" y="75" class="l">⭐  Tổng số sao</text><text x="230" y="75" class="v" text-anchor="end">1</text></g><g class="row" style="animation-delay:120ms"><text x="25" y="113" class="l">📦  Repo public</text><text x="230" y="113" class="v" text-anchor="end">12</text></g><g class="row" style="animation-delay:240ms"><text x="25" y="151" class="l">🔨  Commit năm nay</text><text x="230" y="151" class="v" text-anchor="end">103</text></g><g class="row" style="animation-delay:360ms"><text x="260" y="75" class="l">🔀  Pull request</text><text x="465" y="75" class="v" text-anchor="end">3</text></g><g class="row" style="animation-delay:480ms"><text x="260" y="113" class="l">❗  Issue</text><text x="465" y="113" class="v" text-anchor="end">2</text></g><g class="row" style="animation-delay:600ms"><text x="260" y="151" class="l">🤝  Đóng góp vào repo</text><text x="465" y="151" class="v" text-anchor="end">4</text></g>
+</svg>
