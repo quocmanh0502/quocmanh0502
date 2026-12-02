@@ -4,6 +4,6 @@
 
 ### Về mình
 
-- 📍 Hà Tĩnh, Việt Nam
+- 📍 Hà Nội, Việt Nam
 - 🌱 Đang học AI: thị giác máy tính và dữ liệu tổng hợp
 - 🛠️ Python · PyTorch · Git
