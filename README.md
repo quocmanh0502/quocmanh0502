@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" width="100%" alt="Xin chào, mình là Hoàng Quốc Mạnh" />
+  <img src="banner.svg?v=2" width="100%" alt="Xin chào, mình là Hoàng Quốc Mạnh" />
 </p>
 
 ### Về mình
